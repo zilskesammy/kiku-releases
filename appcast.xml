@@ -3,6 +3,14 @@
   <channel>
     <title>Kiku</title>
     <item>
+      <title>Kiku 0.3.22</title>
+      <pubDate>Mon, 07 Dec 2026 12:15:44 GMT</pubDate>
+      <sparkle:version>202612071215</sparkle:version>
+      <sparkle:shortVersionString>0.3.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zilskesammy/kiku-releases/releases/download/v0.3.22/Kiku.zip" type="application/octet-stream" sparkle:edSignature="Fd9LLRKwI9NtrPUWVu795wnbHVIdlTz6fv9C7322uZeB53a3HS7caRJ8MIFQAITZkpF46mp6+QfMcPpGKTbVAQ==" length="3749882"/>
+    </item>
+    <item>
       <title>Kiku 0.3.21</title>
       <pubDate>Mon, 07 Dec 2026 11:47:14 GMT</pubDate>
       <sparkle:version>202612071146</sparkle:version>
